@@ -2,7 +2,6 @@
 
 <img width="92" height="92" alt="holy shit" src="https://github.com/user-attachments/assets/9b3ed7a9-dce4-49ed-b198-7bcc9c1dfcad" />
 
-[https://ockfeld.github.io/flickr-shuffle/](https://ockfeld.github.io/flickr-shuffle/)
 
 ## Overview
 
