@@ -1,7 +1,5 @@
 # flickr-shuffle
 
-
-**Live Tool:** [https://ockfeld.github.io/flickr-shuffle/](https://ockfeld.github.io/flickr-shuffle/)
   
 ## Project Structure
 
