@@ -28,4 +28,8 @@ flickr-shuffle/
 ## Links
 
 * **Live Tool:** [https://ockfeld.github.io/flickr-shuffle/](https://ockfeld.github.io/flickr-shuffle/)
-* **Author:** Också Stewart (`ockfeld`)
+
+
+## License
+
+© 2026 Också Stewart (`ockfeld`). All rights reserved.
