@@ -1,5 +1,12 @@
 # flickr-shuffle
 
+## Overview
+
+Custom static HTML photostream shuffle tool (`ockfeld archive // deep shuffle`) built by **Också Stewart** (`ockfeld`) for exploring the `ockfeld` Flickr archive (`user_id=185082625@N02`, 5,000+ photos).
+
+After a `2112ms` splash screen, the tool redirects to a randomized Flickr search URL across multiple sort modes (`interestingness-desc`, `relevance`, `date-posted-asc`, `date-posted-desc`), page numbers (`1`–`250`), and a random seed (`_s`), jumping into a random segment of the photostream while keeping local sequential context intact above and below the landing point.
+
+
   
 ## Project Structure
 
@@ -10,12 +17,6 @@ flickr-shuffle/
 ├── MS-Gothic.woff2
 └── README.md
 ```
-
-## Overview
-
-Custom static HTML photostream shuffle tool (`ockfeld archive // deep shuffle`) built by **Också Stewart** (`ockfeld`) for exploring the `ockfeld` Flickr archive (`user_id=185082625@N02`, 5,000+ photos).
-
-After a `2112ms` splash screen, the tool redirects to a randomized Flickr search URL across multiple sort modes (`interestingness-desc`, `relevance`, `date-posted-asc`, `date-posted-desc`), page numbers (`1`–`250`), and a random seed (`_s`), jumping into a random segment of the photostream while keeping local sequential context intact above and below the landing point.
 
 
 ## How It Works
